@@ -1,4 +1,5 @@
-import {Map, TileLayer, Marker, GeoJSON} from 'leaflet';
+// Leaflet comes from window.L: leaflet.bouncemarker patches only that copy of Marker.
+const {Map, TileLayer, Marker, GeoJSON} = window.L;
 
 let map;
 const UNKNOWN_VISIT = 'unknown';  // places_log.UNKNOWN_VISIT
